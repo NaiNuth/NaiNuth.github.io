@@ -32,11 +32,11 @@
     },
     {
       "id": "instagram",
-      "enabled": false,
+      "enabled": true,
       "label": "Instagram",
       "handle": "@bynainuth",
       "url": "https://www.instagram.com/bynainuth/",
-      "description": "เบื้องหลังการทำคลิปและไอเดีย AI ประจำวัน (เปิดใช้งานหลังสมัครบัญชี @bynainuth)"
+      "description": "Reels เบื้องหลัง AI · อัปเดตผลงานและเวิร์กโฟลว์สั้นๆ"
     }
   ],
   "featured": {

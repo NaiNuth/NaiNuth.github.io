@@ -332,6 +332,11 @@ body {
   box-shadow: 0 6px 16px rgba(24, 119, 242, 0.28);
 }
 
+.channel-icon--instagram {
+  background: linear-gradient(135deg, #F58529 0%, #DD2A7B 52%, #8134AF 100%);
+  box-shadow: 0 6px 16px rgba(221, 42, 123, 0.28);
+}
+
 .channel-icon--tiktok {
   background: linear-gradient(135deg, #1F1D36 0%, #0D0C18 100%);
   border: 1px solid rgba(255, 255, 255, 0.18);

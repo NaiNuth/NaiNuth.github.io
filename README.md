@@ -7,11 +7,9 @@
 
 ## ช่องทางที่เปิดใช้งานปัจจุบัน
 - Facebook Page: https://www.facebook.com/ByNaiNuth/
+- Instagram: https://www.instagram.com/bynainuth/
 - TikTok: https://www.tiktok.com/@bynainuth
 - YouTube: https://www.youtube.com/@ByNaiNuth
-
-## การเพิ่ม Instagram (`@bynainuth`) ในอนาคต
-เมื่อสมัครบัญชี `@bynainuth` เรียบร้อยแล้ว สามารถอัปเดต `links.json` (`"enabled": true`) และเพิ่มการ์ด Instagram ลงใน `index.html` แล้ว `git push` — หน้าเว็บจะอัปเดตอัตโนมัติภายในไม่กี่วินาที
 
 ## การผูก Custom Domain (เช่น `bynainuth.com`) ในอนาคต
 1. สร้างไฟล์ชื่อ `CNAME` (ไม่มีนามสกุล) ใส่ชื่อโดเมนเช่น `bynainuth.com`
