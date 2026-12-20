@@ -1,0 +1,48 @@
+{
+  "brand": {
+    "name": "นายณัฐ · ByNaiNuth",
+    "handle": "@ByNaiNuth",
+    "ci": "Signature 01",
+    "url": "https://nainuth.github.io/"
+  },
+  "channels": [
+    {
+      "id": "facebook-page",
+      "enabled": true,
+      "label": "Facebook · นายณัฐ",
+      "handle": "ByNaiNuth",
+      "url": "https://www.facebook.com/ByNaiNuth/",
+      "description": "คลิป Reels · บทความสั้น · เวิร์กโฟลว์ AI ใช้ได้จริง"
+    },
+    {
+      "id": "tiktok",
+      "enabled": true,
+      "label": "TikTok",
+      "handle": "@bynainuth",
+      "url": "https://www.tiktok.com/@bynainuth",
+      "description": "คลิปสั้นเบื้องหลังสั่ง AI ทำงานแทน จบใน 1 นาที"
+    },
+    {
+      "id": "youtube",
+      "enabled": true,
+      "label": "YouTube · นายณัฐ",
+      "handle": "@ByNaiNuth",
+      "url": "https://www.youtube.com/@ByNaiNuth",
+      "description": "YouTube Shorts & เจาะลึกเบื้องหลังเวิร์กโฟลว์ AI"
+    },
+    {
+      "id": "instagram",
+      "enabled": false,
+      "label": "Instagram",
+      "handle": "@bynainuth",
+      "url": "https://www.instagram.com/bynainuth/",
+      "description": "เบื้องหลังการทำคลิปและไอเดีย AI ประจำวัน (เปิดใช้งานหลังสมัครบัญชี @bynainuth)"
+    }
+  ],
+  "featured": {
+    "kicker": "BEHIND THE SCENES · 1:20",
+    "title": "ใช้ให้ AI ทำ Reel แทนตั้งแต่ 0 ยันตั้งเวลาลงเพจ!",
+    "description": "เบื้องหลัง 6 ขั้นตอนจริงจากหน้าจอ Antigravity · AI Studio · Flow NB3",
+    "url": "https://youtube.com/shorts/NJJlzeOir9A"
+  }
+}
