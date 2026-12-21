@@ -447,6 +447,17 @@ body {
   background: var(--ci-indigo-deep);
 }
 
+.featured-thumb-wrap--landscape {
+  flex: 0 0 116px;
+  width: 116px;
+  aspect-ratio: 16 / 9;
+}
+
+.featured-thumb-wrap--landscape .play-badge {
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+}
+
 .featured-thumb {
   display: block;
   width: 100%;
@@ -604,5 +615,10 @@ body {
   .featured-card {
     padding: 13px 13px;
     gap: 11px;
+  }
+
+  .featured-thumb-wrap--landscape {
+    flex-basis: 96px;
+    width: 96px;
   }
 }
