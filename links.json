@@ -37,6 +37,14 @@
       "handle": "@bynainuth",
       "url": "https://www.instagram.com/bynainuth/",
       "description": "Reels เบื้องหลัง AI · อัปเดตผลงานและเวิร์กโฟลว์สั้นๆ"
+    },
+    {
+      "id": "x",
+      "enabled": true,
+      "label": "X (Twitter)",
+      "handle": "@ByNaiNuth",
+      "url": "https://x.com/ByNaiNuth",
+      "description": "อัปเดตไว · คลิปสั้นและเบื้องหลังระบบ AI ใช้งานจริง"
     }
   ],
   "featured": {

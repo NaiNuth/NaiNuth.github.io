@@ -348,6 +348,12 @@ body {
   box-shadow: 0 6px 16px rgba(255, 40, 40, 0.28);
 }
 
+.channel-icon--x {
+  background: linear-gradient(135deg, #1B1A26 0%, #09080E 100%);
+  border: 1px solid rgba(234, 231, 250, 0.22);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.42);
+}
+
 .channel-body {
   flex: 1 1 auto;
   min-width: 0;
