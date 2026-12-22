@@ -3,7 +3,7 @@
 หน้ารวมช่องทางโซเชียลมีเดียทางการของ **นายณัฐ (`@ByNaiNuth`)** ออกแบบตามชุดอัตลักษณ์ทางการ **Signature 01** (`#18162C`, `#FFB64C`, `#FF583D`, `#EAE7FA`, ฟอนต์ `Prompt`)
 
 - **URL หลักทางการ:** https://nuth.fyi/links
-- **URL Mirror เดิม (GitHub Pages):** https://nainuth.github.io/
+- **URL เดิม (GitHub Pages):** https://nainuth.github.io/ *(ตั้ง redirect อัตโนมัติไป `https://nuth.fyi/links` ด้วย `meta refresh` + `window.location.replace` และคง `og:image` ไว้สำหรับพรีวิวโพสต์เก่า)*
 - **นโยบายความปลอดภัยแพลตฟอร์ม:** Pure static HTML/CSS (`https://`), ชี้ตรงไปยัง URL ทางการของแต่ละแพลตฟอร์มโดยไม่ใช้ตัวย่อลิงก์หรือสคริปต์ Redirect อัตโนมัติ, แยกแบรนด์ส่วนตัวออกจากบัญชีส่วนตัวและงานโชว์รูมรถ
 
 ## ช่องทางที่เปิดใช้งานปัจจุบัน
